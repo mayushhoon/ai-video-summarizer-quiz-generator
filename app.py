@@ -88,3 +88,5 @@ if st.button("Analyze Uploaded Video"):
                 # Delete the temporary file from your local computer
                 if 'video_path' in locals() and os.path.exists(video_path):
                     os.remove(video_path)
+
+#streamlit run app.py
