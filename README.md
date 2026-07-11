@@ -35,6 +35,7 @@ Ensure you have a `requirements.txt` file in your project directory containing t
     
     streamlit
     python-dotenv
+    youtube-transcript-api
     google-genai
 
 Then install them using `pip`:<br>
