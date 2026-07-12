@@ -16,42 +16,52 @@ An interactive local web application built with **Streamlit** and the modern **G
 ## 🛠️ Prerequisites & Installation
 
 ### 1. Clone the Repository
-    git clone <repository-url>
-    cd ai-video-summarizer-quiz-generator
-
+```bash
+git clone https://github.com/mayushhoon/ai-video-summarizer-quiz-generator.git
+```
+```bash
+cd ai-video-summarizer-quiz-generator
+```
+    
 ### 2. Set Up a Python Virtual Environment
 It is highly recommended to run this inside an isolated virtual environment:
 
-    # On Windows
-    python -m venv venv
-    venv\Scripts\activate
-    
-    # On macOS/Linux
-    python3 -m venv venv
-    source venv/Scripts/activate
+```bash
+python -m venv venv
+```
+```bash
+# On Windows
+venv\Scripts\activate
+```
+```bash
+# On macOS/Linux
+source venv/Scripts/activate
+```
 
 ### 3. Install Required Dependencies
 Ensure you have a `requirements.txt` file in your project directory containing the following lines:<br>
-    
-    streamlit
-    python-dotenv
-    youtube-transcript-api
-    google-genai
 
-Then install them using `pip`:<br>
- 
-    pip install -r requirements.txt
+```bash
+streamlit
+python-dotenv
+youtube-transcript-api
+google-genai
+```
 
----
+Then install them using `pip`:
+
+```bash 
+pip install -r requirements.txt
+```
 
 ## 🔑 Environment Configuration
 
 1. Obtain a free Gemini API Key from the official Google AI Studio Console.
 2. Create a new file named `.env` in the root folder of your project.
 3. Add your key directly to the file using the variable name below:
-
-    GEMINI_API_KEY=youractualgooglegenaikeyhere
-   
+```
+    GEMINI_API_KEY=YourActualGoogleGenAIkeyhere
+```
 
 > ⚠️ **Important Security Note:** Do not include spaces, quotes, or brackets around your API key string. Ensure your `.gitignore` file includes `.env` so you do not accidentally expose your secure credentials publicly on GitHub.
 
@@ -59,10 +69,11 @@ Then install them using `pip`:<br>
 
 ## 🖥️ How to Run the App
 
-Execute the app from your active terminal: <br>
+Execute the app from your active terminal:
 
-    streamlit run app.py
-
+```bash
+streamlit run app.py
+```
 
 Streamlit will automatically initialize the local server and open your default browser to `http://localhost:8501`. 
 
